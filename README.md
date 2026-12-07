@@ -1,7 +1,9 @@
-# MEC Academy — versão inicial
-1. Crie os arquivos da raiz e da pasta js no GitHub Web. Ative Pages em Settings > Pages > Deploy from a branch > main / root. Não publique dados privados.
-2. Firebase Authentication: habilite email/senha e Google. Adicione professorgaldino.github.io em Authorized domains. Crie Firestore Standard em modo produção e publique firebase/firestore.rules.
-3. Cloudflare Dashboard: Workers & Pages > Create Worker. Cole backend/worker.js no editor de código (módulo ES). Configure os secrets SERVICE_ACCOUNT (JSON de uma conta de serviço com acesso Datastore User) e ADMIN_UID (UID da sua conta Firebase verificada). Nunca coloque esses valores no GitHub. A conta de serviço deve ter privilégios mínimos. Se não conseguir criar uma conta de serviço, não abra as regras do Firestore.
-4. Substitua API em js/config.js pela URL HTTPS do Worker. Faça cadastro, verifique e-mail, entre novamente. O administrador publica um curso pelo painel JSON. Use IDs novos para novas versões de curso.
-5. Antes de uso real: teste login, acesso direto à aula bloqueada, submissão repetida, acesso a tentativa de outro usuário, ausência de gabarito na resposta, concorrência e cotas. Não foram executados testes integrados. Não use dados reais de menores antes de auditoria.
-Limitações: esta versão não implementa turmas, edição de cursos, professor completo, dissertativas, associação, histórico visível, revisão espaçada, simuladores, certificados ou relatórios. Não possui proteção de rate limit por usuário. A instalação PWA varia por navegador. O backend depende da disponibilidade e das cotas do Cloudflare e Firebase. GitHub Pages tem restrições sobre transações sensíveis; para uso real, hospede a autenticação em serviço apropriado e ajuste a origem do Worker. O código é uma base de desenvolvimento, não uma entrega de produção.
+# MEC Academy — pacote consolidado
+
+Extraia o ZIP e envie os arquivos e pastas diretamente à raiz do repositório curso-mec, branch main. Preserve as configurações já publicadas no Firebase e Cloudflare. O endereço da API já está configurado.
+
+IMPORTANTE: backend/worker.js é a cópia original do repositório inicial, não a versão 1.1.1 instalada posteriormente no Cloudflare. Não publique esse arquivo no Cloudflare nem substitua o Worker ativo. As regras do Firestore também são a cópia original; não reaplique sem revisão. Nenhuma chave privada está incluída.
+
+Após publicação, teste em janela anônima, entre como administrador, crie um curso de teste com identificador novo e duas aulas. Teste reprovação, aprovação, bloqueio e acesso como aluno.
+
+A interface oferece cadastro visual de cursos, aulas e questões, nota mínima, XP e progresso. Edição de cursos publicados, turmas, módulos independentes, certificados e relatórios avançados continuam pendentes. Testes integrados e auditoria de segurança ainda necessários antes do uso com dados reais de alunos.
