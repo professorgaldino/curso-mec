@@ -1,3 +1,6 @@
+## Atualização 2.0.2
+Substitua os arquivos preservando as pastas. Não é necessário alterar o Worker para esta correção de autenticação. Teste cadastro, confirmação de e-mail, login e recuperação.
+
 ## Atualização visual 2.0.1
 Envie os arquivos preservando as pastas. Se já usa v2.0, não é necessário republicar o Worker para esta alteração visual. Backend e regras permanecem iguais ao pacote v2.0.
 
