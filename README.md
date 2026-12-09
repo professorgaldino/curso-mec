@@ -1,3 +1,6 @@
+## Atualização visual 2.0.1
+Envie os arquivos preservando as pastas. Se já usa v2.0, não é necessário republicar o Worker para esta alteração visual. Backend e regras permanecem iguais ao pacote v2.0.
+
 # MECVANCE Academy 2.0 — candidata a testes
 Conhecimento que move a indústria.
 Faça backup do Worker e dos dados antes de atualizar. Publique backend/worker.js no Cloudflare mantendo SERVICE_ACCOUNT e ADMIN_UID. Depois envie os arquivos à raiz do GitHub via Upload files. Preserve regras Firestore (acesso direto negado). Não exige Blaze. Teste em ambiente separado antes de produção. Cursos antigos mantêm IDs e notas; edição mantém aprovações antigas; novas aulas começam com 60%. Arquivamento não exclui dados. Certificados são públicos por código aleatório; informe o aluno antes da emissão. PDF via impressão do navegador. Vídeos por links. Não há migração obrigatória. Limite de tamanho do curso permanece.
