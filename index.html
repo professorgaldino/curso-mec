@@ -1,1 +1,118 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#10283c"><title>MECVANCE Academy</title><link rel="stylesheet" href="style.css"><link rel="manifest" href="manifest.json"></head><body><header><strong>MEC <span>Academy</span></strong><button id="theme">Tema</button><button id="logout" hidden>Sair</button></header><main id="app">Carregando…</main><footer>MECVANCE Academy · Metrologia e Desenho Técnico</footer><script type="module" src="js/app.js"></script></body></html>
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#061827">
+
+    <title>MECVANCE Academy</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+
+    <style>
+        header {
+            background: #061827;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 16px;
+            padding: 16px 5%;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            flex: 1;
+        }
+
+        .brand img {
+            width: 220px;
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            display: block;
+        }
+
+        .brand-info strong {
+            color: #F5F7FA;
+            font-size: 24px;
+        }
+
+        .brand-info span {
+            color: #FF7900;
+        }
+
+        .brand-info p {
+            color: #BFC7CE;
+            font-size: 13px;
+            margin: 5px 0;
+        }
+
+        .header-actions {
+            display: flex;
+            gap: 8px;
+        }
+
+        footer {
+            background: #061827;
+            color: #BFC7CE;
+            text-align: center;
+        }
+
+        @media (max-width: 600px) {
+            .brand {
+                flex-direction: column;
+                text-align: center;
+                width: 100%;
+                flex-basis: 100%;
+            }
+
+            .brand img {
+                width: 260px;
+            }
+
+            .header-actions {
+                width: 100%;
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="brand">
+            <img
+                src="./Identidade%20Industrial%20MECVANCE%20Academy.png"
+                alt="Logotipo oficial MECVANCE Academy"
+            >
+
+            <div class="brand-info">
+                <strong>MEC<span>VANCE</span> Academy</strong>
+                <p>Conhecimento que move a indústria.</p>
+            </div>
+        </div>
+
+        <div class="header-actions">
+            <button id="theme">Tema</button>
+            <button id="logout" hidden>Sair</button>
+        </div>
+    </header>
+
+    <main id="app">
+        Carregando…
+    </main>
+
+    <footer>
+        MECVANCE Academy · Conhecimento que move a indústria.
+    </footer>
+
+    <script type="module" src="js/app.js"></script>
+
+</body>
+</html>
