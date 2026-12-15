@@ -11,3 +11,11 @@
 # 2.0 — implementação parcial
 Identidade oficial, edição e arquivamento de cursos, rascunhos, carga horária, títulos e legendas de mídias enviadas, certificado verificável e impressão PDF.
 Pendentes: QR, PNG, Instagram, histórico completo, preview aluno, módulos, testes integrados.
+
+## v2.1
+- Painel Master separado, rota inicial por perfil validado no servidor.
+- Master exclusivo por UID e e-mail verificado.
+- Prévia local de aulas e avaliações sem gravação.
+
+## v2.2
+- Interface responsiva, cartões administrativos, indicadores percentuais, cabeçalho com marca e formulários adaptados. Backend v2.1 preservado.

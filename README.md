@@ -11,3 +11,9 @@ Pendências: QR, PNG, Instagram, histórico completo, módulos, preview aluno, f
 
 ## Atualização v2.0.3
 Substitua os arquivos no GitHub mantendo as pastas. Não altere o Worker ou Firebase se já usa v2.0.2. O temporizador local não remove bloqueios do Firebase. Teste cadastro, reenvio, confirmação e alteração de e-mail com uma conta de teste.
+
+## Atualização v2.1 (obrigatória no Worker)
+No Firebase Authentication > Users, copie o UID da conta verificada galdinoprofessor100@gmail.com. No Cloudflare Worker, Settings > Variables and Secrets, ajuste ADMIN_UID para esse UID, preserve SERVICE_ACCOUNT e publique backend/worker.js. Depois publique o frontend no GitHub. Outros perfis administrativos anteriores perdem acesso administrativo, mas seus dados permanecem. A prévia não grava notas nem emite certificados; permite abrir aulas publicadas para inspeção. Teste com Master e aluno.
+
+## Atualização v2.2
+Se já publicou o Worker v2.1, atualize apenas o GitHub. Se ainda usa v2.0.3, siga também a etapa obrigatória do Worker v2.1 acima.
