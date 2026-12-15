@@ -1,3 +1,6 @@
+## v2.0.3
+- Confirmação de e-mail com interface dedicada, espera local de 60 segundos (300 após limite), verificação manual e periódica limitada, alteração de e-mail mediante confirmação e mensagens em português.
+
 ## 2.0.2
 - Cadastro e recuperação de senha em telas próprias, validação de campos e mensagens em português.
 
